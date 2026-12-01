@@ -5,13 +5,14 @@
 }
 
 body {
-  font-family: serif;
+  font-family:'Times New Roman', Times, serif;
   min-height: 100vh;
 }
 
 .head {
     display: block;
-    background-color: rgb(50, 34, 143);
+    background-color: rgba(35, 15, 148, 0.829);
+    color: #15151b;
     padding: 10px;
     padding-bottom: 50px;
     padding-top: 15px;
@@ -108,7 +109,7 @@ main dd{
 
 .foot {
     display: block;
-    background-color: rgb(86, 98, 168);
+    background-color: rgb(103, 89, 180);
     padding: 20px;
     text-align: left;
 }
